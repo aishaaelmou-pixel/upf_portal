@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 180" role="img" aria-label="UPF University">
+  <rect width="420" height="180" rx="18" fill="#ffffff"/>
+  <g transform="translate(16 16)">
+    <rect x="0" y="0" width="86" height="96" rx="3" fill="#153b78"/>
+    <rect x="94" y="0" width="86" height="96" rx="3" fill="#153b78"/>
+    <rect x="188" y="0" width="86" height="96" rx="3" fill="#153b78"/>
+    <rect x="282" y="0" width="72" height="96" rx="3" fill="#153b78"/>
+    <rect x="348" y="62" width="34" height="34" rx="2" fill="#153b78"/>
+
+    <text x="43" y="76" text-anchor="middle" fill="#ffffff"
+          font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="500">U</text>
+    <text x="137" y="76" text-anchor="middle" fill="#ffffff"
+          font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="500">P</text>
+    <text x="231" y="76" text-anchor="middle" fill="#ffffff"
+          font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="500">F</text>
+
+    <text x="2" y="140" fill="#7a8494"
+          font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="500">University</text>
+  </g>
+</svg>

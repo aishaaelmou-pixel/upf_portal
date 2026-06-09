@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>
+<body style="font-family:sans-serif;padding:20px;text-align:center;background:#0d1b35;color:#fff;">
+<h2>Test Scanner QR</h2>
+<div id="reader" style="width:100%;max-width:400px;margin:0 auto;"></div>
+<div id="result" style="margin-top:20px;padding:15px;background:rgba(255,255,255,.1);border-radius:10px;"></div>
+<script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+<script>
+const html5QrCode = new Html5Qrcode("reader");
+html5QrCode.start(
+    { facingMode: "environment" },
+    { fps: 25, qrbox: { width: 250, height: 250 } },
+    (text) => {
+        html5QrCode.stop();
+        document.getElementById('result').innerHTML = '<b>Détecté :</b><br>' + text + '<br><br><a href="' + text + '" style="color:#60a5fa">Ouvrir ce lien</a>';
+    },
+    () => {}
+).catch(e => {
+    document.getElementById('result').innerHTML = 'Erreur caméra: ' + e;
+});
+</script>
+</body>
+</html>

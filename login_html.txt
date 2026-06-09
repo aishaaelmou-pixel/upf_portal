@@ -1,0 +1,222 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion — UPF Portal</title>
+    <link rel="preload" as="style" href="http://127.0.0.1:8000/build/assets/app-DIhfI-sT.css" /><link rel="modulepreload" as="script" href="http://127.0.0.1:8000/build/assets/app-OgF03oqG.js" /><link rel="stylesheet" href="http://127.0.0.1:8000/build/assets/app-DIhfI-sT.css" /><script type="module" src="http://127.0.0.1:8000/build/assets/app-OgF03oqG.js"></script>    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+<div class="auth-page">
+    <div class="auth-brand-panel">
+        <img src="http://127.0.0.1:8000/images/upf-logo.png" alt="Université Privée de Fès" class="mb-4" style="max-height:110px;width:auto;background:#fff;border-radius:12px;padding:10px 14px;">
+        <div class="brand-logo">UPF <span>Portal</span></div>
+        <p class="mb-0 opacity-75">Plateforme de gestion pédagogique et administrative</p>
+        <p class="small opacity-50">TW2 — Projet de Fin de Module 2025/2026</p>
+        <ul class="features mt-4">
+            <li><i class="bi bi-journal-check"></i> Notes, absences & emploi du temps</li>
+            <li><i class="bi bi-mortarboard"></i> Espace cours type Classroom</li>
+            <li><i class="bi bi-building"></i> Réservation de salles</li>
+            <li><i class="bi bi-file-earmark-pdf"></i> Demandes administratives & PDF</li>
+            <li><i class="bi bi-shield-lock"></i> Sécurisé par rôles & API REST</li>
+        </ul>
+    </div>
+
+    <div class="auth-form-panel">
+        <div class="auth-form-inner">
+            <h2>Connexion</h2>
+            <p class="text-muted mb-4">Accédez à votre espace selon votre rôle</p>
+
+                        
+            <form method="POST" action="http://127.0.0.1:8000/login">
+                <input type="hidden" name="_token" value="ZJTZOiVteT7LqcTQvfv3q5VPNaZi3Llz7strUjFX" autocomplete="off">
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Adresse email</label>
+                    <div class="input-group-icon">
+                        <i class="bi bi-envelope"></i>
+                        <input type="email" name="email" class="form-control form-control-lg "
+                               value="" required autofocus placeholder="nom@upf.ma">
+                    </div>
+                                    </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Mot de passe</label>
+                    <div class="input-group-icon position-relative">
+                        <i class="bi bi-lock"></i>
+                        <input type="password" name="password" id="password" class="form-control form-control-lg pe-5" required>
+                        <button type="button" class="btn btn-link position-absolute end-0 top-50 translate-middle-y text-muted"
+                                data-toggle-password="#password" tabindex="-1">
+                            <i class="bi bi-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="mb-4 d-flex justify-content-between align-items-center">
+                    <div class="form-check mb-0">
+                        <input type="checkbox" name="remember" class="form-check-input" id="remember">
+                        <label class="form-check-label" for="remember">Rester connecté</label>
+                    </div>
+                    <a href="http://127.0.0.1:8000/forgot-password" class="text-decoration-none small text-upf-link">Mot de passe oublié ?</a>
+                </div>
+
+                <button type="submit" class="btn btn-upf w-100 btn-lg py-3 mb-3">
+                    <i class="bi bi-box-arrow-in-right me-2"></i>Se connecter
+                </button>
+            </form>
+
+            <div class="divider text-center my-3 position-relative">
+                <span class="bg-white px-3 text-muted small position-relative z-1">OU</span>
+                <hr class="position-absolute top-50 start-0 end-0 m-0 z-0">
+            </div>
+
+            <div class="sso-buttons d-flex flex-column gap-2 mb-4">
+                <a href="http://127.0.0.1:8000/auth/google" class="btn-sso btn-google">
+                    <i class="bi bi-google"></i> Continuer avec Google
+                </a>
+                <a href="http://127.0.0.1:8000/auth/microsoft" class="btn-sso btn-microsoft">
+                    <i class="bi bi-microsoft"></i> Continuer avec Microsoft
+                </a>
+                <div class="d-flex gap-2">
+                    <a href="http://127.0.0.1:8000/login/qr" class="btn-sso btn-qr flex-fill text-center text-decoration-none">
+                        <i class="bi bi-qr-code-scan"></i> QR Code
+                    </a>
+                    <button type="button" class="btn-sso btn-biometric flex-fill" id="btnBiometricLogin">
+                        <i class="bi bi-fingerprint"></i> Biométrie
+                    </button>
+                </div>
+            </div>
+
+            <p class="text-center mb-4">
+                <span class="text-muted">Pas encore de compte ?</span>
+                <a href="http://127.0.0.1:8000/register" class="text-decoration-none fw-bold ms-1 text-upf-link">S'inscrire</a>
+            </p>
+
+            <p class="text-center mb-3">
+                <a href="http://127.0.0.1:8000" class="text-decoration-none small"><i class="bi bi-arrow-left"></i> Retour à l'accueil</a>
+            </p>
+            <div class="demo-accounts">
+                <p class="small fw-semibold text-muted mb-2"><i class="bi bi-lightning-charge"></i> Connexion rapide (démo)</p>
+                <button type="button" class="demo-btn" data-demo-email="admin@upf.ma">
+                    <i class="bi bi-shield-check text-primary"></i> Administration — admin@upf.ma
+                </button>
+                <button type="button" class="demo-btn" data-demo-email="mkzadri@upf.ma">
+                    <i class="bi bi-person-workspace text-primary"></i> Professeur — mkzadri@upf.ma
+                </button>
+                <button type="button" class="demo-btn" data-demo-email="etudiant1@upf.ma">
+                    <i class="bi bi-mortarboard text-primary"></i> Étudiant — etudiant1@upf.ma
+                </button>
+                <p class="small text-muted mb-0 mt-2">Mot de passe : <code>password</code></p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="modal fade" id="biometricModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content text-center py-4 px-3" style="border-radius:20px; border:none; box-shadow: 0 10px 30px rgba(0,0,0,0.15);">
+            <div class="modal-body">
+                <div class="biometric-icon-container mb-4">
+                    <i class="bi bi-fingerprint" id="biometricIcon" style="font-size: 4.5rem; color: var(--upf-primary); transition: all 0.3s ease;"></i>
+                    <div class="scanner-bar" id="scannerBar"></div>
+                </div>
+                <h4 class="fw-bold mb-2" id="biometricTitle">Authentification Biométrique</h4>
+                <p class="text-muted" id="biometricStatus">Veuillez scanner votre empreinte digitale ou utiliser Face ID...</p>
+                
+                <div class="d-flex justify-content-center gap-2 mt-4">
+                    <button type="button" class="btn btn-outline-secondary px-4" data-bs-dismiss="modal">Annuler</button>
+                    <button type="button" class="btn btn-upf px-4" id="btnSimulateBiometricSuccess">Simuler le Scan</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<form id="biometricLoginForm" action="http://127.0.0.1:8000/login/biometric" method="POST" class="d-none">
+    <input type="hidden" name="_token" value="ZJTZOiVteT7LqcTQvfv3q5VPNaZi3Llz7strUjFX" autocomplete="off">    <input type="hidden" name="biometric_token" id="biometricToken" value="">
+</form>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        // Toggle password visibility
+        const toggleBtn = document.querySelector('[data-toggle-password]');
+        if (toggleBtn) {
+            toggleBtn.addEventListener('click', function() {
+                const target = document.querySelector(this.getAttribute('data-toggle-password'));
+                const icon = this.querySelector('i');
+                if (target.type === 'password') {
+                    target.type = 'text';
+                    icon.classList.replace('bi-eye', 'bi-eye-slash');
+                } else {
+                    target.type = 'password';
+                    icon.classList.replace('bi-eye-slash', 'bi-eye');
+                }
+            });
+        }
+
+        // Demo autofill
+        document.querySelectorAll('.demo-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const email = this.getAttribute('data-demo-email');
+                document.querySelector('input[name="email"]').value = email;
+                document.querySelector('input[name="password"]').value = 'password';
+            });
+        });
+
+        // Biometrics Modal
+        const biometricBtn = document.getElementById('btnBiometricLogin');
+        const biometricModalEl = document.getElementById('biometricModal');
+        let biometricModal;
+        if (biometricBtn && biometricModalEl) {
+            biometricModal = new bootstrap.Modal(biometricModalEl);
+            biometricBtn.addEventListener('click', function() {
+                biometricModal.show();
+                resetBiometricUI();
+                startBiometricScan();
+            });
+        }
+
+        function resetBiometricUI() {
+            const icon = document.getElementById('biometricIcon');
+            const status = document.getElementById('biometricStatus');
+            const scanner = document.getElementById('scannerBar');
+            
+            icon.style.color = 'var(--upf-primary)';
+            icon.className = 'bi bi-fingerprint';
+            status.innerText = 'Veuillez scanner votre empreinte digitale ou utiliser Face ID...';
+            status.className = 'text-muted';
+            scanner.style.display = 'block';
+        }
+
+        function startBiometricScan() {
+            // Trigger webauthn navigator.credentials.get if available
+            if (navigator.credentials && navigator.credentials.get) {
+                // We run it as a silent background option, but fallback to simulation
+                console.log("WebAuthn option is available");
+            }
+        }
+
+        const simulateSuccessBtn = document.getElementById('btnSimulateBiometricSuccess');
+        if (simulateSuccessBtn) {
+            simulateSuccessBtn.addEventListener('click', function() {
+                const icon = document.getElementById('biometricIcon');
+                const status = document.getElementById('biometricStatus');
+                const scanner = document.getElementById('scannerBar');
+                
+                scanner.style.display = 'none';
+                icon.style.color = '#10b981';
+                icon.className = 'bi bi-check-circle-fill';
+                status.innerText = 'Authentification réussie ! Redirection...';
+                status.className = 'text-success fw-semibold';
+
+                setTimeout(() => {
+                    document.getElementById('biometricToken').value = 'mock-biometric-token';
+                    document.getElementById('biometricLoginForm').submit();
+                }, 1200);
+            });
+        }
+    });
+</script>
+</body>
+</html>
+
